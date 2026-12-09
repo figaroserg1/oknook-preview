@@ -11,11 +11,11 @@
 
 ## Цены
 
-- Бюджетное остекление квартиры — от 4 500 ₽/м²
-- Тёплый пятикамерный профиль с энергосберегающим стеклопакетом — от 5 900 ₽/м²
-- Панорамное остекление — от 7 900 ₽/м²
-- Дизайнерское решение — от 9 900 ₽/м²
-- Точная стоимость — в смете после замера.
+- Бюджетное остекление квартиры – от 4 500 ₽/м²
+- Тёплый пятикамерный профиль с энергосберегающим стеклопакетом – от 5 900 ₽/м²
+- Панорамное остекление – от 7 900 ₽/м²
+- Дизайнерское решение – от 9 900 ₽/м²
+- Точная стоимость – в смете после замера.
 
 ## Гарантия и оплата
 
@@ -24,29 +24,29 @@
 
 ## Где работаем
 
-- [Будённовск](https://xn--j1aaicca.xn--p1ai/branch/budennovsk/) — Ставропольский край
-- [Арзгир](https://xn--j1aaicca.xn--p1ai/branch/arzgir/) — Ставропольский край
-- [Левокумское](https://xn--j1aaicca.xn--p1ai/branch/levokumskoe/) — Ставропольский край
-- [Нефтекумск](https://xn--j1aaicca.xn--p1ai/branch/neftekumsk/) — Ставропольский край
-- [Новоселицкое](https://xn--j1aaicca.xn--p1ai/branch/novoselitskoe/) — Ставропольский край
-- [Благодарный](https://xn--j1aaicca.xn--p1ai/branch/blagodarny/) — Ставропольский край
-- [Зеленокумск](https://xn--j1aaicca.xn--p1ai/branch/zelenokumsk/) — Ставропольский край
-- [Александровское](https://xn--j1aaicca.xn--p1ai/branch/aleksandrovskoe/) — Ставропольский край
-- [Курская](https://xn--j1aaicca.xn--p1ai/branch/kurskaya/) — Ставропольский край
-- [Степное](https://xn--j1aaicca.xn--p1ai/branch/stepnoe/) — Ставропольский край
-- [Ставрополь](https://xn--j1aaicca.xn--p1ai/branch/stavropol/) — Ставропольский край
-- [Михайловск](https://xn--j1aaicca.xn--p1ai/branch/mikhaylovsk/) — Ставропольский край
-- [Изобильный](https://xn--j1aaicca.xn--p1ai/branch/izobilny/) — Ставропольский край
-- [Красногвардейское](https://xn--j1aaicca.xn--p1ai/branch/krasnogvardeyskoe/) — Ставропольский край
-- [Новоалександровск](https://xn--j1aaicca.xn--p1ai/branch/novoaleksandrovsk/) — Ставропольский край
-- [Невинномысск](https://xn--j1aaicca.xn--p1ai/branch/nevinnomyssk/) — Ставропольский край
-- [Ачикулак](https://xn--j1aaicca.xn--p1ai/branch/achikulak/) — Ставропольский край
-- [Курсавка](https://xn--j1aaicca.xn--p1ai/branch/kursavka/) — Ставропольский край
-- [Черкесск](https://xn--j1aaicca.xn--p1ai/branch/cherkessk/) — Карачаево-Черкесская Республика
-- [Карачаевск](https://xn--j1aaicca.xn--p1ai/branch/karachaevsk/) — Карачаево-Черкесская Республика
-- [Зеленчукская](https://xn--j1aaicca.xn--p1ai/branch/zelenchukskaya/) — Карачаево-Черкесская Республика
-- [Домбай](https://xn--j1aaicca.xn--p1ai/branch/dombay/) — Карачаево-Черкесская Республика
-- [Архыз](https://xn--j1aaicca.xn--p1ai/branch/arkhyz/) — Карачаево-Черкесская Республика
+- [Будённовск](https://xn--j1aaicca.xn--p1ai/branch/budennovsk/) – Ставропольский край
+- [Арзгир](https://xn--j1aaicca.xn--p1ai/branch/arzgir/) – Ставропольский край
+- [Левокумское](https://xn--j1aaicca.xn--p1ai/branch/levokumskoe/) – Ставропольский край
+- [Нефтекумск](https://xn--j1aaicca.xn--p1ai/branch/neftekumsk/) – Ставропольский край
+- [Новоселицкое](https://xn--j1aaicca.xn--p1ai/branch/novoselitskoe/) – Ставропольский край
+- [Благодарный](https://xn--j1aaicca.xn--p1ai/branch/blagodarny/) – Ставропольский край
+- [Зеленокумск](https://xn--j1aaicca.xn--p1ai/branch/zelenokumsk/) – Ставропольский край
+- [Александровское](https://xn--j1aaicca.xn--p1ai/branch/aleksandrovskoe/) – Ставропольский край
+- [Курская](https://xn--j1aaicca.xn--p1ai/branch/kurskaya/) – Ставропольский край
+- [Степное](https://xn--j1aaicca.xn--p1ai/branch/stepnoe/) – Ставропольский край
+- [Ставрополь](https://xn--j1aaicca.xn--p1ai/branch/stavropol/) – Ставропольский край
+- [Михайловск](https://xn--j1aaicca.xn--p1ai/branch/mikhaylovsk/) – Ставропольский край
+- [Изобильный](https://xn--j1aaicca.xn--p1ai/branch/izobilny/) – Ставропольский край
+- [Красногвардейское](https://xn--j1aaicca.xn--p1ai/branch/krasnogvardeyskoe/) – Ставропольский край
+- [Новоалександровск](https://xn--j1aaicca.xn--p1ai/branch/novoaleksandrovsk/) – Ставропольский край
+- [Невинномысск](https://xn--j1aaicca.xn--p1ai/branch/nevinnomyssk/) – Ставропольский край
+- [Ачикулак](https://xn--j1aaicca.xn--p1ai/branch/achikulak/) – Ставропольский край
+- [Курсавка](https://xn--j1aaicca.xn--p1ai/branch/kursavka/) – Ставропольский край
+- [Черкесск](https://xn--j1aaicca.xn--p1ai/branch/cherkessk/) – Карачаево-Черкесская Республика
+- [Карачаевск](https://xn--j1aaicca.xn--p1ai/branch/karachaevsk/) – Карачаево-Черкесская Республика
+- [Зеленчукская](https://xn--j1aaicca.xn--p1ai/branch/zelenchukskaya/) – Карачаево-Черкесская Республика
+- [Домбай](https://xn--j1aaicca.xn--p1ai/branch/dombay/) – Карачаево-Черкесская Республика
+- [Архыз](https://xn--j1aaicca.xn--p1ai/branch/arkhyz/) – Карачаево-Черкесская Республика
 
 ## Контакты
 
